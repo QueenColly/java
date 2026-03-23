@@ -1,0 +1,5 @@
+THREE TYPES OF LANGUAGES 
+
+1. Machine language
+2. Assembly language
+3. High level language
